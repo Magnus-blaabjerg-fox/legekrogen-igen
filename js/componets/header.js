@@ -1,19 +1,17 @@
 export function header() {
   let header = document.querySelector(".header");
 
-  
-
   header.insertAdjacentHTML(
     "beforeend",
     `
-        <div class="fri-fragt">
-        <div class="content fragt-placement">
-          <i class="fa-solid fa-truck"></i>
-          <p>Fri fragt ved køb over 499,-</p>
+        
+        <div class=" fragt-placement">
+          
+<p><i class="fa-solid fa-truck"></i> Fri fragt ved køb over 499,-</p>
         </div>
-      </div>
+      
       <div class="bcc-header-color">
-        <nav class="mainNav content">
+        <nav class="mainNav ">
           <a href="index.html" class="header-logo"
             ><img src="assets/logo/legekrogen_logo.png" alt="logo"
           /></a>
@@ -25,16 +23,45 @@ export function header() {
 
           <ul class="mainNav-ul">
             <li class="mainNav-item">
-              <a href="#product" class="link">Legetøj</a>
+              <a href="index.html" class="link">Producter</a>
             </li>
             <li class="mainNav-item">
-              <a href="#favorit" class="link">Månedens favorit</a>
+              <a href="index.html" class="link">FAQ</a>
             </li>
             <li class="mainNav-item">
-              <a href="#kundeklub" class="link">Kundeklub</a>
+              <a href="index.html" class="link">Kundeklubben</a>
             </li>
           </ul>
         </nav>
       </div>`,
   );
+  const burger = document.querySelector(".burger");
+  const nav = document.querySelector(".mainNav-ul");
+  const links = document.querySelectorAll(".mainNav-ul a");
+  const bars = document.querySelectorAll(".bar");
+
+  burger.addEventListener("click", () => {
+    nav.classList.toggle("show");
+    bars.forEach((bar) => {
+      bar.classList.toggle("active");
+    });
+  });
+
+  links.forEach((link) => {
+    link.addEventListener("click", () => {
+      nav.classList.remove("show");
+      bars.forEach((bar) => {
+        bar.classList.remove("active");
+      });
+    });
+  });
+
+  window.addEventListener("resize", () => {
+    if (window.innerWidth > 500) {
+      nav.classList.remove("show");
+      bars.forEach((bar) => {
+        bar.classList.remove("active");
+      });
+    }
+  });
 }

@@ -1,3 +1,49 @@
-body{
-    background-color: aqua;
+.fragt-placement {
+  display: flex;
+  justify-content: center;
+  margin: auto;
+  background-color: #D7E6EC;
+  padding-top: 5px;
+  padding-bottom: 5px;
+}
+
+.bcc-header-color{
+    background-color: #355674;
+}
+.mainNav{
+    max-width: 1380px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+}
+
+.mainNav-ul{
+    list-style: none;
+  color: white;
+  display: none;
+}
+.bar {
+  height: 4px;
+  width: 25px;
+  background-color: white;
+  border-radius: 100px;
+  transition: 300ms ease;
+  gap: 10px;
+}
+
+.bar:nth-child(1).active {
+  transform: rotate(45deg) translate(10px, 5px);
+}
+
+.bar:nth-child(2).active {
+  display: none;
+}
+.bar:nth-child(3).active {
+  transform: rotate(-45deg) translate(10px, -5px);
+}
+
+.mainNav-ul.show{
+    display: block;
 }
