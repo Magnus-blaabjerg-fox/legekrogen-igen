@@ -57,7 +57,7 @@ export function header() {
   });
 
   window.addEventListener("resize", () => {
-    if (window.innerWidth > 500) {
+    if (window.innerWidth > 768) {
       nav.classList.remove("show");
       bars.forEach((bar) => {
         bar.classList.remove("active");
