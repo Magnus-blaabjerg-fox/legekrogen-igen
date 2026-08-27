@@ -1,0 +1,42 @@
+.hero-side-1 {
+  position: relative;
+  overflow: hidden;
+  width: 100%;
+  height: 90vh;
+}
+.hero-side-1 img {
+  object-fit: cover;
+  object-position: 40% 40%;
+  height: 100%;
+  width: 100%;
+}
+
+.overlay {
+  background-color: #c1adce93;
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+}
+.tekst-slider {
+  position: absolute;
+  inset: 0;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  z-index: 2;
+}
+.slider-h2 {
+  font-family: "Square Peg";
+  font-size: 65px;
+  font-weight: 300;
+}
+
+.slider-ptag {
+  font-family: "Quicksand";
+  font-size: 18px;
+  padding: 10px;
+}

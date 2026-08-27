@@ -1,5 +1,5 @@
 export function header() {
-  let headers = document.querySelector(".header");
+  const headers = document.querySelector(".header");
 
   headers.insertAdjacentHTML(
     "beforeend",
@@ -67,7 +67,7 @@ export function header() {
 }
 
 export function footer() {
-  let footers = document.querySelector(".footer");
+  const footers = document.querySelector(".footer");
   footers.insertAdjacentHTML(
     "beforeend",
     `
