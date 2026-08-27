@@ -1,0 +1,42 @@
+.productcards {
+  background-color: #c1adce;
+  color: white;
+}
+.cardcontainer {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+.productcard {
+  max-width: 1380px;
+  margin: auto;
+
+  display: flex;
+  flex-wrap: wrap;
+  flex-direction: column;
+  color: white;
+  padding-bottom: 40px;
+}
+.productcard img {
+  height: 290px;
+  object-fit: cover;
+}
+.cardcontent {
+  padding: 10px;
+  background-color: #9478a7;
+  border-radius: 0 0 10px 10px;
+}
+.producth2EtPluk {
+  padding-top: 108px;
+  font-family: "Square Peg";
+  font-size: 40px;
+  font-weight: 300;
+  text-align: center;
+}
+.producth2Legetøj {
+  font-family: "Quicksand";
+  font-size: 45px;
+  font-weight: 300;
+  text-align: center;
+  padding-bottom: 60px;
+}
