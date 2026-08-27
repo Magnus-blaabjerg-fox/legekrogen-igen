@@ -1,7 +1,7 @@
 export function header() {
-  let header = document.querySelector(".header");
+  let headers = document.querySelector(".header");
 
-  header.insertAdjacentHTML(
+  headers.insertAdjacentHTML(
     "beforeend",
     `
         
@@ -64,4 +64,38 @@ export function header() {
       });
     }
   });
+}
+
+export function footer() {
+  let footers = document.querySelector(".footer");
+  footers.insertAdjacentHTML(
+    "beforeend",
+    `
+    <div class="footer-content ">
+        <div class="kundeservice">
+          <h2 class="kontakt-h2">Kundeservice</h2>
+          <p class="footer-kontakt"><i class="fa-regular fa-envelope"></i> kontakt@legekrogen.dk</p>
+          <p class="footer-kontakt"><i class="fa-solid fa-phone"></i> +45 23 45 67 89</p>
+        </div>
+        <div class="follow-os">
+          <h1 class="follow-h1">Følg os</h1>
+          <div class="svger">
+            <a href="index.html"
+              ><img
+                src="assets/icons/icons8-facebook-24.svg"
+                alt="face"
+                class="footer-svger"
+            /></a>
+            <a href="index.html"
+              ><img
+                src="assets/icons/icons8-instagram-24.svg"
+                alt="insta"
+                class="footer-svger"
+            /></a>
+          </div>
+        </div>
+      
+      </div>
+    `,
+  );
 }

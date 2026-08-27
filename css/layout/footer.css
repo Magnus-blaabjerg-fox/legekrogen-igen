@@ -1,0 +1,52 @@
+.footer{
+    background-color: #355674;
+    
+}
+.footer-content {
+    padding: 50px 10px 50px 10px;
+    
+    max-width: 1380px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    color: white;
+}
+.kontakt-h2 {
+  font-family: "Square Peg";
+  font-size: 40px;
+  place-self: center;
+  font-weight: 300;
+}
+.footer-kontakt {
+  font-family: "Quicksand";
+  font-size: 16px;
+  place-self: center;
+  font-weight: 300;
+  padding-top: 5px;
+}
+.follow-h1 {
+  font-family: "Square Peg";
+  font-size: 40px;
+  place-self: center;
+  font-weight: 300;
+}
+.footer-svger {
+  width: 52px;
+  height: 49px;
+}
+@media (max-width: 768px) {
+  .footer-content {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+
+    padding-left: 10px;
+    padding-right: 10px;
+    gap: 20px;
+  }
+  .svger {
+   display: flex;
+   justify-content: center;
+}
+  
+}
