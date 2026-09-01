@@ -1,0 +1,37 @@
+.kontakt{
+background-color: #D7E6EC;
+padding-top: 108px;
+padding-bottom: 108px;
+}
+.kontakt-holder {
+  position: relative;
+  z-index: 2;
+  font-size: 25px;
+  padding-bottom: 20px;
+  color: #355674;
+  display: flex;
+  flex-direction: column;
+  place-items: center;
+  gap: 30px;
+}
+.kontakt-form-p {
+  font-size: 18px;
+  font-family: "Quicksand";
+  font-weight: 300;
+  text-align: center;
+}
+.kontakt-form-h2 {
+  font-size: 65px;
+  font-family: "Square Peg";
+  font-weight: 300;
+  text-align: center;
+}
+.kontakt-holder button{
+    background-color: #355674;
+    width: 300px;
+    height: 45px;
+    text-align: center;
+    border: none;
+    border-radius: 23px;
+    color: #FFFFFF;
+}

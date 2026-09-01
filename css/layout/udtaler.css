@@ -1,0 +1,45 @@
+.quest {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding-top: 60px;
+  padding-bottom: 60px;
+  padding-left: 10px;
+  padding-right: 10px;
+}
+.finth2 {
+  font-size: 40px;
+  font-family: "Square Peg";
+  color: #355674;
+}
+.normalh2 {
+  font-size: 45px;
+  font-family: "Quicksand";
+  padding-bottom: 50px;
+  color: #355674;
+}
+.udtalercontainer {
+  justify-content: center;
+  text-align: center;
+  flex-wrap: wrap;
+}
+
+.udtaler {
+  font-size: 18px;
+  font-family: "Quicksand";
+  width: 500px;
+  padding-bottom: 20px;
+  color: #355674;
+}
+.farogmor {
+  font-size: 24px;
+  font-family: "Square Peg";
+  padding-bottom: 30px;
+  color: #9478a7;
+}
+@media (max-width: 768px) {
+  .udtaler {
+    width: 300px;
+  }
+}

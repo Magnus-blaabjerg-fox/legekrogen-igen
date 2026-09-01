@@ -99,3 +99,20 @@ export function footer() {
     `,
   );
 }
+
+export function kontakt() {
+  const kontakts = document.querySelector(".kontakt");
+  kontakts.insertAdjacentHTML(
+    "beforeend",
+    `
+    <div class="kontakt-holder">
+          <p class="kontakt-form-p">
+            Kunne du også tænke dig at blive <br />
+            medlem af vores
+          </p>
+          <h2 class="kontakt-form-h2">Kundeklub?</h2>
+          <button><a href="index.html">BLIV MEDLEM NU!</a></button>
+        </div>
+    `,
+  );
+}
