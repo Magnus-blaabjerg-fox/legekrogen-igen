@@ -40,3 +40,26 @@
   font-size: 18px;
   padding: 10px;
 }
+
+/* anden side */
+.overlay-side2 {
+  background-color: #c1adce93;
+  height: 250px;
+  position: absolute;
+  display: flex;
+  align-self: center;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+}
+.slider-h2-produ {
+  font-family: "Square Peg";
+  font-size: 40px;
+  font-weight: 300;
+}
+.slider-ptag-produ{
+  font-family: "Quicksand";
+  font-size: 45px;
+  padding: 10px;
+  font-weight: 200;
+}

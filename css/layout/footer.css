@@ -1,15 +1,14 @@
-.footer{
-    background-color: #355674;
-    
+.footer {
+  background-color: #355674;
 }
 .footer-content {
-    padding: 50px 10px 50px 10px;
-    
-    max-width: 1380px;
-    margin: auto;
-    display: flex;
-    justify-content: space-between;
-    color: white;
+  padding: 50px 10px 50px 10px;
+
+  max-width: 1380px;
+  margin: auto;
+  display: flex;
+  justify-content: space-evenly;
+  color: white;
 }
 .kontakt-h2 {
   font-family: "Square Peg";
@@ -45,8 +44,7 @@
     gap: 20px;
   }
   .svger {
-   display: flex;
-   justify-content: center;
-}
-  
+    display: flex;
+    justify-content: center;
+  }
 }
