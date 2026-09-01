@@ -1,31 +1,38 @@
 .productcards {
   background-color: #c1adce;
   color: white;
+  padding-bottom: 40px;
 }
 .cardcontainer {
   display: flex;
   flex-wrap: wrap;
-  gap: 20px;
-}
-.productcard {
+  gap: 40px;
   max-width: 1380px;
   margin: auto;
+  justify-content: center;
+}
+.productcard {
+  width: 300px;
 
   display: flex;
   flex-wrap: wrap;
   flex-direction: column;
+  
   color: white;
-  padding-bottom: 40px;
+  
+  padding-bottom: 20px;
+  
 }
 .productcard img {
   height: 290px;
   object-fit: cover;
+  border-radius: 16px 16px 0 0;
 }
 .cardcontent {
   padding: 10px;
   background-color: #9478a7;
-  border-radius: 0 0 10px 10px;
-  margin-bottom: 108px;
+  border-radius: 0 0 16px 16px;
+  margin-bottom: 20px;
 }
 .producth2EtPluk {
   padding-top: 108px;
@@ -40,4 +47,32 @@
   font-weight: 300;
   text-align: center;
   padding-bottom: 60px;
+}
+.productptag{
+ font-family: "Quicksand";
+ font-size: 18px;
+ 
+}
+.cardcontent h2{
+  font-family: "Quicksand";
+ font-size: 18px;
+  font-weight: 200;
+}
+.productpriser{
+font-family: "Quicksand";
+font-size: 26px;
+}
+
+/* alle cards under */
+
+
+.cardcontaineralle{
+  display: flex;
+  flex-wrap: wrap;
+  gap: 50px;
+  padding-left: 10px;
+  padding-right: 10px;
+  max-width: 1050px;
+  margin: auto;
+  justify-content: center;
 }

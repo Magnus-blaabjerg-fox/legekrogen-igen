@@ -23,7 +23,7 @@ export function header() {
 
           <ul class="mainNav-ul">
             <li class="mainNav-item">
-              <a href="index.html" class="link">Producter</a>
+              <a href="producter.html" class="link">Producter</a>
             </li>
             <li class="mainNav-item">
               <a href="index.html" class="link">FAQ</a>
