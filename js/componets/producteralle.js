@@ -5,7 +5,7 @@ export function productcardalle() {
   const productcardalle = document.querySelector(".cardcontaineralle");
   if (productcardalle) {
     data.forEach((p) => {
-      const productalleID = p._id;
+      const productID = p._id;
 
       productcardalle.insertAdjacentHTML(
         "beforeend",
@@ -16,8 +16,8 @@ export function productcardalle() {
          <h2>${p.title}</h2>
          <p class="productptag">${p.description}</p>
          <p class="productpriser">${p.price} kr</p> 
-        
-        </div>
+         </div>
+         <button class="addToFavBtn" id="${p.id}">KØB</button>
     </div>
         `,
       );

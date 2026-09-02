@@ -31,8 +31,8 @@
 .cardcontent {
   padding: 10px;
   background-color: #9478a7;
-  border-radius: 0 0 16px 16px;
-  margin-bottom: 20px;
+  
+  
 }
 .producth2EtPluk {
   padding-top: 108px;
@@ -75,4 +75,20 @@ font-size: 26px;
   max-width: 1050px;
   margin: auto;
   justify-content: center;
+}
+
+/* køb ting */
+.addToFavBtn{
+    border: none;
+    border-radius: 0 0 16px 16px;
+    background: #6B5879;
+    text-align: center;
+    font-family:"Quicksand";
+    font-size: 18px;
+    color: white;
+    height: 43px;
+    cursor: pointer;
+    &:hover{
+      background: #604f6c;
+    }
 }

@@ -1,0 +1,87 @@
+.kontakt-form {
+  min-height: 500px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding-bottom: 60px;
+  padding-top: 60px;
+}
+.kontakt-form {
+  display: flex;
+  justify-content: center;
+}
+
+input,
+textarea {
+  font-family: "Quicksand";
+
+  padding: 0.8rem 1rem;
+  background-color: transparent;
+  font-size: 1rem;
+  color: black;
+  border: 1px solid #bcbcbc;
+  border-radius: 28px;
+  position: relative;
+  z-index: 2;
+  width: 300px;
+  margin: 10px;
+  @media (min-width: 768px) {
+    width: 600px;
+  }
+}
+
+textarea {
+  min-height: 200px;
+  resize: none;
+  position: relative;
+  z-index: 2;
+}
+
+::placeholder {
+  padding: 5px;
+  color: #bcbcbc;
+  font-family: "Square Peg";
+  font-size: 22px;
+}
+
+.btn {
+  margin: 10px;
+  background-color: #9478a7;
+  color: white;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.15rem;
+  border: none;
+  font-family: "Quicksand";
+  font-size: 14px;
+  outline: none;
+  cursor: pointer;
+  border-radius: 40px;
+  position: relative;
+  z-index: 2;
+  width: 300px;
+  height: 45px;
+  @media (min-width: 768px) {
+    width: 600px;
+  }
+  &:hover {
+    background-color: #7e678d;
+  }
+}
+
+.form-message {
+  margin-top: 10px;
+  padding: 10px;
+  font-weight: 700;
+  text-align: center;
+  display: none;
+  
+  z-index: 2;
+}
+.form-message.error {
+  display: block;
+  background-color: #ffe1e1;
+  color: #a83232;
+  border: 1px solid #a83232;
+}

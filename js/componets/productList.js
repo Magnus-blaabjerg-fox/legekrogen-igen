@@ -20,8 +20,9 @@ export function productList() {
          <h2>${p.title}</h2>
          <p class="productptag">${p.description}</p>
          <p class="productpriser">${p.price} kr</p> 
-        
-        </div>
+         
+         </div>
+         <button class="addToFavBtn" id="${p.id}">KØB</button>
     </div>
         `,
       );
